@@ -4,7 +4,7 @@ date: 2026-11-19
 summary: ICT Platform Challenge: Hybrid & Cloud
 tags: Events
 ---
-# ICT Platform Challenge
+## ICT Platform Challenge
 
 Deze donderdag mocht ik naar het VAC in Leuven voor de finale van de challenge "Hybrid Cloud & Network" die De Lijn samen met Editx: IT Challenges & IT Jobs organiseerde.
 

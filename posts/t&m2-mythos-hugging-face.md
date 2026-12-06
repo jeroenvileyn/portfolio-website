@@ -1,8 +1,8 @@
 ---
-title: From Mythos to open models
-date: 2026-11-17
+title: Tech & Meet 2 (2026): From Mythos to open models
+date: 2026-10-27
 summary: Tech & Meet over security in AI (mythos) en open modellen
-tags: Events
+tags: Tech&Meet, Events
 ---
 ## Van Mythos tot open modellen
 

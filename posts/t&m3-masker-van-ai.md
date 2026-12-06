@@ -1,8 +1,8 @@
 ---
-title: Het Masker van AI
+title: Tech & Meet 3 (2026): Het Masker van AI
 date: 2026-11-17
 summary: Tech & Meet over het masker van AI van Wim Casteels
-tags: Events
+tags: Tech&Meet, Events
 ---
 ## Het Masker van AI
 
