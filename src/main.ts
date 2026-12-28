@@ -69,7 +69,7 @@ function renderNav() {
 function renderFooter() {
   $("#footer")!.innerHTML = `
     <div class="container footer">
-      <span>© ${new Date().getFullYear()} ${esc(site.name)}</span>
+      <span>© ${new Date().getFullYear()} ${esc(site.name)} <a href="https://puzzles.jeroenvileyn.be/" target="_blank" rel="noopener">${t("puzzles")}</a></span>
       <span>${t("footerNote")}</span>
     </div>`;
 }
