@@ -4,17 +4,18 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <meta name="description" content="Jeroen Vileyn portfolio" />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <meta name="theme-color" content="#090c14" />
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
   <title>Blog</title>
 </head>
 <body data-page="blog">
+  <a class="skip-link" href="#main">Skip to content</a>
   <header id="nav"></header>
-  <main class="container section page-top">
+  <main id="main" class="container page">
     <h1 class="page-title">Blog</h1>
-    <p id="blog-intro" class="muted"></p>
+    <p id="blog-intro" class="lead"></p>
     <div id="tag-filter" class="tag-filter"></div>
-    <div id="all-posts" class="post-list"></div>
+    <div id="all-posts" class="panel rows"></div>
   </main>
   <footer id="footer"></footer>
   <script type="module" src="/src/main.ts"></script>

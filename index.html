@@ -4,39 +4,43 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <meta name="description" content="Jeroen Vileyn portfolio" />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <meta name="theme-color" content="#090c14" />
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
   <title>Portfolio</title>
 </head>
 <body data-page="home">
+  <a class="skip-link" href="#main">Skip to content</a>
   <header id="nav"></header>
-  <main>
-    <section id="hero" class="hero container"></section>
+  <main id="main">
+    <section id="hero" class="hero"><canvas id="pattern"></canvas><div id="hero-content" class="container hero-content"></div></section>
+
+    <div class="container"><ul id="highlights" class="panel highlights"></ul></div>
 
     <section id="about" class="container section">
-      <h2 class="section-title"><span>01</span> <b id="about-title"></b></h2>
-      <div id="about-content"></div>
+      <h2 id="about-title"></h2>
+      <div id="about-content" class="about"></div>
     </section>
 
     <section id="projects" class="container section">
-      <h2 class="section-title"><span>02</span> <b id="projects-title"></b></h2>
-      <div id="project-list" class="grid"></div>
+      <h2 id="projects-title"></h2>
+      <div id="project-list" class="projects"></div>
     </section>
 
     <section id="experience" class="container section">
-      <h2 class="section-title"><span>03</span> <b id="experience-title"></b></h2>
-      <ol id="timeline" class="timeline"></ol>
+      <h2 id="experience-title"></h2>
+      <ol id="timeline" class="panel rows"></ol>
     </section>
 
     <section id="blog" class="container section">
-      <h2 class="section-title"><span>04</span> <b id="blog-title"></b></h2>
-      <div id="latest-posts" class="post-list"></div>
-      <a id="all-posts-link" class="text-link" href="blog.html"></a>
+      <div class="section-head">
+        <h2 id="blog-title"></h2>
+        <a id="all-posts-link" class="text-link" href="blog.html"></a>
+      </div>
+      <div id="latest-posts" class="panel rows"></div>
     </section>
 
     <section id="contact" class="container section">
-      <h2 class="section-title"><span>05</span> <b id="contact-title"></b></h2>
-      <div id="contact-content"></div>
+      <div id="contact-content" class="panel contact"></div>
     </section>
   </main>
   <footer id="footer"></footer>

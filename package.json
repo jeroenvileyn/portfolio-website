@@ -9,6 +9,7 @@
     "preview": "vite preview"
   },
   "dependencies": {
+    "@fontsource-variable/instrument-sans": "^6.0.0",
     "marked": "^15.0.0"
   },
   "devDependencies": {

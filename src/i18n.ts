@@ -16,7 +16,7 @@ const en = {
   projectsTitle: "Projects",
   experienceTitle: "Experience & education",
   latestPosts: "Latest posts",
-  allPosts: "All posts →",
+  allPosts: "All posts",
   contactTitle: "Contact",
   skills: "Skills",
   certifications: "Certifications",
@@ -34,6 +34,7 @@ const en = {
   linkCode: "Code",
   linkWriteup: "Write-up",
   linkDemo: "Demo",
+  menu: "Menu",
   showMore: "Show more",
   showLess: "Show less",
 };
@@ -51,7 +52,7 @@ const nl: typeof en = {
   projectsTitle: "Projecten",
   experienceTitle: "Ervaring & opleiding",
   latestPosts: "Recente posts",
-  allPosts: "Alle posts →",
+  allPosts: "Alle posts",
   contactTitle: "Contact",
   skills: "Vaardigheden",
   certifications: "Certificaten",
@@ -69,6 +70,7 @@ const nl: typeof en = {
   linkCode: "Code",
   linkWriteup: "Write-up",
   linkDemo: "Demo",
+  menu: "Menu",
   showMore: "Toon meer",
   showLess: "Toon minder",
 };

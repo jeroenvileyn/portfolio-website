@@ -1,6 +1,8 @@
 /* types.ts — describes the shape of your content.
    If you forget a field or make a typo in content/site.ts, your editor shows an error. */
 
+import type { IconName } from "./icons";
+
 export type Lang = "en" | "nl";
 
 /** A piece of text in both languages. */
@@ -26,6 +28,8 @@ export interface Project {
   /** Optional longer text, hidden until the visitor clicks "Show more". One item per paragraph. */
   details?: Text[];
   tags: string[];
+  /** Small icon on the card (names are in icons.ts). */
+  icon?: IconName;
   links: { code?: string; writeup?: string; demo?: string };
 }
 
@@ -49,6 +53,8 @@ export interface SiteContent {
   location: Text;
   status?: Text;
   photo?: string;
+  /** Short proof points at the bottom of the opening. */
+  highlights?: { icon?: IconName; title: Text; text: Text; url: string }[];
   cv?: Partial<Record<Lang, string>>;
   about: Text[];
   focus: Text[];

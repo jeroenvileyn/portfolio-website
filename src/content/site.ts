@@ -27,6 +27,11 @@ export const site: SiteContent = {
   },
   photo: "",
   cv: { en: "", nl: "" },
+  highlights: [
+    { icon: "flag", title: { en: "1st place overall", nl: "1ste plaats algemeen" }, text: { en: "Howest CTF 2025", nl: "Howest CTF 2025" }, url: "#projects" },
+    { icon: "code", title: { en: "Stored XSS found", nl: "Stored XSS gevonden" }, text: { en: "Honeypot project", nl: "Honeypot-project" }, url: "#projects" },
+    { icon: "certificate", title: { en: "Cyberops Associate", nl: "Cyberops Associate" }, text: { en: "Cisco, 2026", nl: "Cisco, 2026" }, url: "#about" },
+  ],
 
   /* ---------- About ---------- */
   about: [
@@ -56,6 +61,7 @@ export const site: SiteContent = {
     {
       title: { en: "Python Security Toolkit", nl: "Python Security Toolkit" },
       category: { en: "Tool", nl: "Tool" },
+      icon: "terminal",
       description: {
         en: "A python tool containing multiple smaller modules.",
         nl: "Een Python-tool die uit meerdere kleinere modules bestaat",
@@ -72,6 +78,7 @@ export const site: SiteContent = {
     {
       title: { en: "Howest CTF 2025", nl: "Howest CTF 2025" },
       category: { en: "CTF", nl: "CTF" },
+      icon: "flag",
       description: {
         en: "We played capture-the-flag competitions with a university team, challenges of all flavors. Finished overall 1st of 2 project/CTF weeks receiving the winners trophy",
         nl: "We hebben ‘capture-the-flag’-wedstrijden gespeeld tegen een universiteitsteam, met allerlei soorten uitdagingen. We zijn als eerste geëindigd in de algemene ranglijst van de twee project-/CTF-weken en hebben de winnaarstrofee in ontvangst genomen.",
@@ -82,6 +89,7 @@ export const site: SiteContent = {
     {
       title: { en: "Honeypot", nl: "Honeypot" },
       category: { en: "Project", nl: "Project" },
+      icon: "honeycomb",
       description: {
         en: "Built a secure webserver with a honeypot to be pentested by students + pentesting other honeypots.",
         nl: "Ik heb een beveiligde webserver met een honeypot opgezet, die door studenten getest kon worden, en heb ook andere honeypots getest.",
@@ -102,6 +110,7 @@ export const site: SiteContent = {
     {
       title: { en: "Simulated Company Environment: Active Directory Attack & Defense", nl: "Homelab: Active Directory aanval & verdediging" },
       category: { en: "Lab", nl: "Lab" },
+      icon: "flask",
       description: {
         en: "Created and secured a company environment \'Katies Kitchens\' based on a past security audit.",
         nl: "Op basis van een eerdere beveiligingsaudit heb ik een bedrijfsomgeving met de naam \'Katies Kitchens\' opgezet en beveiligd.",
@@ -109,7 +118,6 @@ export const site: SiteContent = {
       tags: ["Active Directory", "Linux", "nftables", "restic", "Certificates", "Networking"],
       links: { writeup: "blog.html" },
     },
-
   ],
 
   /* ---------- Experience & education ---------- */
