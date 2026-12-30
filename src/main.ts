@@ -41,6 +41,7 @@ function renderNav() {
         <li><a href="${home}#projects">${t("navProjects")}</a></li>
         <li><a href="${home}#experience">${t("navExperience")}</a></li>
         <li><a href="blog.html" ${page === "blog" ? 'aria-current="page"' : ""}>${t("navBlog")}</a></li>
+        <li><a href="https://puzzles.jeroenvileyn.be/" target="_blank" rel="noopener">${t("puzzles")}</a></li>
         <li><a href="${home}#contact">${t("navContact")}</a></li>
       </ul>
       <button class="lang-btn" lang="${lang === "en" ? "nl" : "en"}" aria-label="${lang === "en" ? "Bekijk in het Nederlands" : "View in English"}">${lang === "en" ? "NL" : "EN"}</button>
@@ -69,7 +70,7 @@ function renderNav() {
 function renderFooter() {
   $("#footer")!.innerHTML = `
     <div class="container footer">
-      <span>© ${new Date().getFullYear()} ${esc(site.name)} <a href="https://puzzles.jeroenvileyn.be/" target="_blank" rel="noopener">${t("puzzles")}</a></span>
+      <span>© ${new Date().getFullYear()} ${esc(site.name)}</span>
       <span>${t("footerNote")}</span>
     </div>`;
 }
